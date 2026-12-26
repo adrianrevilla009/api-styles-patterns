@@ -6,6 +6,14 @@
 
 Show server push over plain HTTP: one long-lived response carrying `text/event-stream` events. Despite the folder name, only SSE is implemented; there is no WebSocket code.
 
+## Requirements
+
+Java 21 (JDK only, no build tool, no network).
+
+## Files
+
+- `Main.java`: the SSE `HttpServer` handler and the `HttpClient` that reads the stream.
+
 ## Run it
 
 ```

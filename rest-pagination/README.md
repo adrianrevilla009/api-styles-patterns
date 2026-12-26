@@ -6,6 +6,14 @@
 
 Show why offset pagination repeats or skips rows when data changes between requests, and how a keyset cursor avoids it.
 
+## Requirements
+
+Java 21 (JDK only, no build tool, no network).
+
+## Files
+
+- `Main.java`: in-memory Orders list, `offsetPage`, `cursorPage` and the cursor encoder/decoder.
+
 ## Run it
 
 ```

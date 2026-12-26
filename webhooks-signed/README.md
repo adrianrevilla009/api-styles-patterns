@@ -6,6 +6,14 @@
 
 Show how a receiver authenticates a webhook and how a sender recovers from transient failures.
 
+## Requirements
+
+Java 21 (JDK only, no build tool, no network).
+
+## Files
+
+- `Main.java`: receiver (signature, timestamp check), sender (retry with backoff) and the demo driver.
+
 ## Run it
 
 ```

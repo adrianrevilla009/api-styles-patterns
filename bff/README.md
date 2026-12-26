@@ -6,6 +6,14 @@
 
 Show a BFF that serves one screen-shaped response by calling an orders service and a customers service in parallel and dropping fields the screen does not need.
 
+## Requirements
+
+Java 21 (JDK only, no build tool, no network).
+
+## Files
+
+- `Main.java`: two downstream stub services, the `/mobile/order-summary` BFF handler and the client check.
+
 ## Run it
 
 ```

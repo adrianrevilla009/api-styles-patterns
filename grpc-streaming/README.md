@@ -6,6 +6,16 @@ A Maven project with `orders.proto` and `Demo.java`: an in-process gRPC server a
 
 Show gRPC unary and server-streaming calls, and how a client deadline turns a slow handler into a `DEADLINE_EXCEEDED` error.
 
+## Requirements
+
+Java 21, Maven, and access to Maven Central (gRPC 1.68.1, protobuf 3.25.5, `protoc` and `protoc-gen-grpc-java` binaries for your OS via `os-maven-plugin`).
+
+## Files
+
+- `pom.xml`: dependencies, protobuf plugin (generates messages and stubs at build time) and `exec-maven-plugin` with main class `lab.Demo`.
+- `src/main/proto/orders.proto`: `Orders` service with `Get` (unary) and `Watch` (server streaming).
+- `src/main/java/lab/Demo.java`: in-process server, client calls and the printed summary.
+
 ## Run it
 
 ```

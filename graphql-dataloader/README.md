@@ -6,6 +6,14 @@
 
 Show the N+1 query problem and how a DataLoader batches the keys requested in one tick into a single fetch.
 
+## Requirements
+
+Java 21 (JDK only, no build tool, no network).
+
+## Files
+
+- `Main.java`: naive resolver loop, the `DataLoader` class and the query counter.
+
 ## Run it
 
 ```

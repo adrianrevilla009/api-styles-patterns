@@ -6,6 +6,14 @@
 
 Show what a SOAP call is on the wire: an HTTP POST of an XML envelope with a `SOAPAction` header. JAX-WS itself is not used because it left the JDK in Java 11.
 
+## Requirements
+
+Java 21 (JDK only, no build tool, no network).
+
+## Files
+
+- `Main.java`: SOAP server stub, hand-built request envelope and the response check.
+
 ## Run it
 
 ```
